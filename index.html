@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Resume Builder</h1>
+    <form id="resumeForm">
+      <label>Name</label><input type="text" id="name" required>
+      <label>Email</label><input type="email" id="email" required>
+      <label>Phone</label><input type="text" id="phone" required>
+      <label>Date of Birth</label><input type="date" id="dob">
+      <label>Address</label><textarea id="address"></textarea>
+      <label>Nationality</label><input type="text" id="nationality">
+      <label>LinkedIn</label><input type="text" id="linkedin">
+      <label>Languages</label><textarea id="languages"></textarea>
+      <label>Hobbies</label><textarea id="hobbies"></textarea>
+      <label>Career Objective</label><textarea id="career"></textarea>
+      <label>Work Experience</label><textarea id="experience"></textarea>
+      <label>Skills</label><textarea id="skills"></textarea>
+      <label>Education 1</label><input type="text" id="edu1">
+      <label>Board/Institute</label><input type="text" id="board1">
+      <label>Year/Percentage</label><input type="text" id="year1">
+      <label>Education 2</label><input type="text" id="edu2">
+      <label>Board/Institute</label><input type="text" id="board2">
+      <label>Year/Percentage</label><input type="text" id="year2">
+      <label>Education 3</label><input type="text" id="edu3">
+      <label>Board/Institute</label><input type="text" id="board3">
+      <label>Year/Percentage</label><input type="text" id="year3">
+      <label>Declaration</label><textarea id="declaration">Al the above information is true to the best of my knowledge.</textarea>
+      <label>Upload Photo</label><input type="file" id="photo" accept="image/*">
+      <button type="submit">Generate Resume</button>
+    </form>
+  </div>
+
+  <div id="output"></div>
+  <button id="downloadBtn" style="display:none;">Download PDF</button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
